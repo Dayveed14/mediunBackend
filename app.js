@@ -11,9 +11,9 @@ const cors = require("cors");
 const { connectDB } = require("./config/db");
 
 // Import refactored route files
-const userRoutes = require("./routes/user.route");
-const postRoutes = require("./routes/post.route");
-const commentRoutes = require("./routes/comment.route");
+const userRoutes = require("./routes/User.route");
+const postRoutes = require("./routes/Post.route");
+const commentRoutes = require("./routes/Comment.route");
 
 // Import shared error handler
 const errorHandler = require("./middleware/errorHandler");
